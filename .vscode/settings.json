@@ -1,0 +1,6 @@
+{
+  // Add the JDBC driver jar so the Java extension includes it when running/debugging
+  "java.project.referencedLibraries": [
+    "${workspaceFolder}/mssql-jdbc-12.4.1.jre11.jar"
+  ]
+}
